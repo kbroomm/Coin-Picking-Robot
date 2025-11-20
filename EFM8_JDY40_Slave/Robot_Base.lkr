@@ -1,0 +1,7 @@
+path=C:\CrossIDE\Call51\Bin\..\lib\small
+lib=libc51.lib
+lib=libint.lib
+lib=liblong.lib
+lib=libfloat.lib
+obj=Robot_Base.obj
+obj=EFM8_JDY40_test.obj
